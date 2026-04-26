@@ -1,0 +1,11 @@
+{
+  "name": "meme-bot-server",
+  "version": "1.0.0",
+  "description": "Telegram meme auto-poster from Reddit",
+  "main": "bot.js",
+  "type": "module",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "node bot.js"
+  }
+}
